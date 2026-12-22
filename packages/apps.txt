@@ -1,0 +1,16 @@
+# =============================================================================
+# Aplicativos do dia a dia, comunicação e mídia (repositórios oficiais)
+# =============================================================================
+
+# Navegador principal (leve, ótimo suporte a Wayland e extensões como uBlock Origin)
+firefox
+
+# Comunicação e música
+discord
+spotify-launcher
+
+# Anotações e produtividade
+obsidian
+
+# Player de mídia
+vlc

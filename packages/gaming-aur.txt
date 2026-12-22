@@ -1,0 +1,6 @@
+# =============================================================================
+# Extras de jogos via AUR (instalados com paru)
+# =============================================================================
+
+# Gerenciador gráfico de versões do GE-Proton para Steam/Lutris/Heroic
+protonup-qt

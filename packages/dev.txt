@@ -1,0 +1,23 @@
+# =============================================================================
+# Ambiente base de desenvolvimento (repositórios oficiais)
+# =============================================================================
+
+# Controle de versão e GitHub
+git
+github-cli
+
+# JavaScript / TypeScript
+nodejs
+npm
+
+# Python (incluindo uv para ambientes ultrarrápidos)
+python
+python-pip
+uv
+
+# Java
+jdk-openjdk
+
+# .NET
+dotnet-sdk
+dotnet-runtime

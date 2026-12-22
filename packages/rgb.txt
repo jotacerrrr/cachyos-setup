@@ -1,0 +1,7 @@
+# =============================================================================
+# Controle de RGB sem precisar do Armoury Crate (repositórios oficiais)
+# =============================================================================
+
+# Suporta placas-mãe ASUS Aura, memórias Kingston/Patriot RGB e diversos periféricos
+openrgb
+i2c-tools

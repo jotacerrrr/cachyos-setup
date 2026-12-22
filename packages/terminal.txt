@@ -1,0 +1,23 @@
+# =============================================================================
+# Terminal Fish + ferramentas modernas de CLI (repositórios oficiais)
+# =============================================================================
+
+# Shell padrão do CachyOS (garantido aqui caso tenha sido alterado)
+fish
+
+# Monitor de processos e info do sistema
+btop
+fastfetch
+
+# Substitutos modernos de comandos clássicos
+eza
+bat
+ripgrep
+fd
+fzf
+zoxide
+
+# Produtividade no terminal e Git TUI
+lazygit
+tmux
+jq

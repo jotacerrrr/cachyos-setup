@@ -1,0 +1,12 @@
+# =============================================================================
+# Jogos no CachyOS + Replay Instantâneo estilo ShadowPlay (repositórios oficiais)
+# =============================================================================
+
+# Meta-pacotes oficiais do CachyOS:
+# - cachyos-gaming-meta: Proton-CachyOS, Wine, umu-launcher, protontricks, codecs, libs 32-bit
+# - cachyos-gaming-applications: Steam, Heroic (Epic/GOG/Amazon), Lutris, MangoHud, GOverlay, Gamescope
+cachyos-gaming-meta
+cachyos-gaming-applications
+
+# Equivalente ao NVIDIA ShadowPlay (usa NVENC da GPU com quase zero perda de FPS)
+gpu-screen-recorder-ui

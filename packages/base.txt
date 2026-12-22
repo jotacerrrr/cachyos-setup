@@ -1,0 +1,27 @@
+# =============================================================================
+# Base do sistema, compactadores, fontes e monitoramento (repositórios oficiais)
+# =============================================================================
+
+# Ferramentas básicas de rede e compilação
+curl
+wget
+base-devel
+
+# Descompactadores (integram automaticamente com o Ark no KDE Plasma — substitui WinRAR)
+7zip
+unrar
+unzip
+zip
+
+# Flatpak (útil como alternativa/fallback via Flathub)
+flatpak
+
+# Monitoramento de sistema (estilo Gerenciador de Tarefas moderno)
+mission-center
+
+# Fontes essenciais (emojis, web e fontes Nerd para o terminal)
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-liberation
+ttf-jetbrains-mono-nerd
